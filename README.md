@@ -10,7 +10,9 @@ HomeStream is a remote-friendly media player for Android TV and Fire TV. Connect
 
 - Browse your Jellyfin library by genre, sorting and watch status.
 - See recently added titles, continue watching and resume from your saved position.
-- Browse film collections, series and episodes, with artwork, descriptions, cast and recommendations where available.
+- Browse Jellyfin film collections, cast and recommendations where available.
+- Open a series to select seasons (including Specials where available) and browse episodes with widescreen thumbnails, descriptions, runtime, watch status and progress.
+- Resume unfinished episodes and return to the selected season and episode after opening its details.
 - Create personal lists and playlists, review viewing history and shuffle unwatched movies.
 - Select available audio and subtitle tracks, skip through playback, use next-episode playback and configure an optional sleep timer.
 
